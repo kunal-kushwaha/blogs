@@ -555,7 +555,7 @@ It's important to clarify what Coder does not aim to be:
 
 While there are several remote development platforms available, Coder is different because it also provides infrastructure layers which is helpful for creating development environments:
 
-- It supports various workspaces, including ARM, Windows, Linux, and macOS.
+- It nvm supports various workspaces, including ARM, Windows, Linux, and macOS.
 - It enables persistent workspaces across all the environments and also offers cloud hosting. 
 - Coder also includes production-ready templates for major cloud platforms like AWS EC2, Azure, Google Cloud, and Kubernetes, further simplifying deployment.
 
@@ -569,5 +569,5 @@ While there are several remote development platforms available, Coder is differe
 - **Join the Community**: Got questions or feedback? Join the Coder [Discord ](https://discord.com/invite/coder)community to connect with fellow developers, share insights, and access various to enhance your cloud journey with Choreo. 
 
 ## Conclusion
-sad(
+sadnv(
 Due to limited hardware resources and time-consuming setup processes, developers often need more support between their local and production environments. These issues can reduce productivity and the time needed to deliver the software. However, Coder addresses these challenges by offering a platform for managing cloud-based development environments. By automating the setup and enhancing security, the Coder helps streamline the development process. Its features, like remote workspaces and scalable infrastructure, make it easier for developers to collaborate and build applications efficiently. Coder’s flexible deployment models and integration options provide a secure and optimized solution for modern development needs.
