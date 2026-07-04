@@ -38,7 +38,7 @@ Coder offers different features:
 **Step 1**: **Create a Kubernetes Cluster on Civo**
 In order to secure access to our kubernetes applications we need to spin a cluster in which our applications will run. Follow the [Civo Documentation](https://www.civo.com/docs/kubernetes/create-a-cluster) for creating a kubernetes cluster.
 
-**NOTE: Make sure to select [helm](https://helm.sh/) from the the [Civo Marketplace](https://www.civo.com/marketplace) while configuring your cluster.**
+**NOTE: Make sure to select [helm](https://helm.sh/) from the [Civo Marketplace](https://www.civo.com/marketplace) while configuring your cluster.**
 
 **Step 2**: **Install and Run Coder in your cluster**
 
@@ -142,7 +142,7 @@ Once the workflow is created using the template you can choose between the diffe
 
 ![image](https://github.com/user-attachments/assets/4199f11d-37c5-4bdd-bfe8-1fb47bb3982f)
 
-You can also choose to setup this workspace in either your preffered IDE or start a code-server. You can setup this workspace on VS Code by clicking on the VS Code Desktop button.
+You can also choose to setup this workspace in either your preferred IDE or start a code-server. You can setup this workspace on VS Code by clicking on the VS Code Desktop button.
 <img width="1440" alt="image" src="https://github.com/user-attachments/assets/b66ec201-87c5-419b-9a83-c09511500d4a">
 
 You can also open any file or directory created in this workspace and can even access the terminal to perform certain operations in the workspace.
@@ -479,7 +479,7 @@ resource "kubernetes_deployment" "main" {
   }
 }
 ```
-**Step - 5**: **Run llama3 in Coder Terminal**
+**Step 5**: **Run llama3 in Coder Terminal**
 
 You can click on the terminal created by coder to access a coder environment. Verify and start Ollama services inside your Kubernetes cluster using coder.
 
@@ -544,11 +544,11 @@ Now let's discuss how it works:
 
 It's important to clarify what Coder does not aim to be:
 
-- **Not an IaC Platform**: The coder supports Terraform integration but is not limited to infrastructure as code functionality.
+- **Not an IaC Platform**: The Coder supports Terraform integration but is not limited to infrastructure as code functionality.
 - **Not a DevOps/CI Platform**: Coder includes best practices for development but does not manage deployment cycles.
 - **Not an Online IDE**: Coder supports major IDEs over secure connections but is not replacing them.
 - **Not a Collaboration Platform**: Collaboration is supported through external tools like Git and IDE extensions.
-- **Not SaaS/Fully-Managed**: The coder requires hosting on a cloud service or private data center, which gives users full control over their deployment.
+- **Not SaaS/Fully-Managed**: The Coder requires hosting on a cloud service or private data center, which gives users full control over their deployment.
 
 
 ## Why Choose Coder?
@@ -565,9 +565,9 @@ While there are several remote development platforms available, Coder is differe
 
 - **Contribute to the Project**: Visit the Coder [GitHub repository](https://github.com/coder/coder) to contribute to its development.
 - **Learn more**: Read the [documentation](https://coder.com/docs) in order to learn more.
-- **Install Coder**: Install the tool [here](https://coder.com/docs/install) and start collaborating with you team mates.
-- **Join the Community**: Got questions or feedback? Join the Coder [Discord ](https://discord.com/invite/coder)community to connect with fellow developers, share insights, and access various to enhance your cloud journey with Choreo. 
+- **Install Coder**: Install the tool [here](https://coder.com/docs/install) and start collaborating with your team mates.
+- **Join the Community**: Got questions or feedback? Join the Coder [Discord ](https://discord.com/invite/coder)community to connect with fellow developers, share insights, and access various resources to enhance your cloud journey with Coder. 
 
 ## Conclusion
 
-Due to limited hardware resources and time-consuming setup processes, developers often need more support between their local and production environments. These issues can reduce productivity and the time needed to deliver the software. However, Coder addresses these challenges by offering a platform for managing cloud-based development environments. By automating the setup and enhancing security, the Coder helps streamline the development process. Its features, like remote workspaces and scalable infrastructure, make it easier for developers to collaborate and build applications efficiently. Coder’s flexible deployment models and integration options provide a secure and optimized solution for modern development needs.
+Due to limited hardware resources and time-consuming setup processes, developers often need more consistency between their local and production environments. These issues can reduce productivity and the time needed to deliver the software. However, Coder addresses these challenges by offering a platform for managing cloud-based development environments. By automating the setup and enhancing security, Coder helps streamline the development process. Its features, like remote workspaces and scalable infrastructure, make it easier for developers to collaborate and build applications efficiently. Coder’s flexible deployment models and integration options provide a secure and optimized solution for modern development needs.
